@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Angelo Cairel | Portfolio</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <header class="main-header">
+    <div class="logo">
+      <a href="#hero">Angelo<span>Cairel</span></a>
+    </div>
+    <nav class="nav-links">
+        <li><a href="#hero" class="nav-link">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+    </nav>
+    <!-- Mobile Hamburger Button -->
+    <button class="hamburger-btn" aria-label="Menu">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+      
+      <!-- Mobile Navigation Menu -->
+      <div class="mobile-nav">
+        <ul>
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+</header>
+  <main>
+    <section id="hero">
+      <div class="hero-content">
+        <div class="hero-text">
+            <h1 class="hero-name">Angelo Cairel</h1>
+            <h2 class="hero-title"><span class="roles"><span class="role-text">IT Student</span></span></h2>
+
+            <p class="hero-description">
+                Creating innovative digital experiences with modern web technologies. 
+                Passionate about building efficient, scalable applications.
+            </p>
+          <div class="cta-buttons">
+            <button id="connectBtn">Let's Connect</button>
+            <button id="viewprojectsBtn">View Projects</button>
+          </div>
+        </div>
+        <div class="hero-image">
+            <div class="profile-image">
+                <!-- Replace with your actual image -->
+                <img src="assets/img/hero-image.png" alt="Profile Image">
+            </div>
+        </div>
+    </div>
+    <div class="scroll-indicator">
+        <span class="scroll-text">Scroll for more</span>
+        <div class="mouse">
+            <div class="mouse-wheel"></div>
+        </div>
+    </div>
+    </section>
+    <section id="about"></section>
+    <section id="skills"></section>
+    <section id="contact">
+      <div class="contact-header">
+        <h2 class="section-title">Get In Touch</h2>
+        <p class="section-subtitle">Have a project in mind? Reach out and let's create something amazing together.</p>
+      </div>
+    
+    <div class="contact-container">
+        <div class="contact-card">
+            <h3><i class="fas fa-info-circle"></i> Contact Details</h3>
+            <p>Available for collaborations and opportunities. Reach out directly:</p>
+            
+            <div class="contact-info">
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <div class="contact-text">
+                        <h4>Email</h4>
+                        <a href="mailto:angelo.techdevs@gmail.com">angelo.techdevs@gmail.com</a>
+                    </div>
+                </div>
+                
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="fas fa-phone-alt"></i>
+                    </div>
+                    <div class="contact-text">
+                        <h4>Phone</h4>
+                        <p>+63 931 191 6602</p>
+                    </div>
+                </div>
+                
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <div class="contact-text">
+                        <h4>Location</h4>
+                        <p>Alubijid, Misamis Oriental PH</p>
+                    </div>
+                </div>
+                
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <div class="contact-text">
+                        <h4>Hours</h4>
+                        <p>Mon–Sat, 9:00 AM – 5:00 PM (UTC+8)</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="contact-card contact-form">
+            <h3><i class="fas fa-paper-plane"></i> Send Message</h3>
+            <form>
+                <div class="form-group">
+                    <label for="name">Complete Name</label>
+                    <input type="text" id="name" class="form-control" placeholder="Your Name" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" class="form-control" placeholder="Your email here" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="subject">Subject</label>
+                    <input type="text" id="subject" class="form-control" placeholder="Your Project Inquiry">
+                </div>
+                
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" class="form-control" placeholder="Your detailed message here..." required></textarea>
+                </div>
+                
+                <button type="submit" class="submit-btn">
+                    <i class="fas fa-paper-plane"></i> Send Message
+                </button>
+            </form>
+        </div>
+    </div>
+    </section>
+
+
+  </main>
+  <footer></footer>
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
