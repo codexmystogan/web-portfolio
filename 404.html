@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Work in Progress | Angelo's Portfolio</title>
+    <style>
+        :root {
+            --primary: #4EEFEB;
+            --secondary: #068FFF;
+            --light: #EEEEEE;
+            --dark: #040404;
+            --dark-transparent: rgba(4, 4, 4, 0.9);
+            --card-bg: rgba(255, 255, 255, 0.05);
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: var(--dark);
+            color: var(--light);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            text-align: center;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 600px;
+            padding: 2rem;
+            background: var(--dark-transparent);
+            border-radius: 12px;
+            backdrop-filter: blur(10px);
+            border: 1px solid var(--card-bg);
+        }
+
+        .emoji {
+            font-size: 5rem;
+            margin-bottom: 1rem;
+            color: var(--primary);
+            animation: float 3s ease-in-out infinite;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            color: var(--primary);
+            background: linear-gradient(90deg, var(--primary), var(--secondary));
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        p {
+            font-size: 1.1rem;
+            margin-bottom: 2rem;
+            opacity: 0.9;
+        }
+
+        .go-back {
+            display: inline-block;
+            padding: 0.8rem 2rem;
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            background: transparent;
+            color: var(--primary);
+            border: 2px solid var(--primary);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .go-back:hover {
+            background: rgba(78, 239, 235, 0.1);
+            transform: translateY(-2px);
+        }
+
+        .go-back::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(78, 239, 235, 0.2), transparent);
+            transition: 0.5s;
+        }
+
+        .go-back:hover::before {
+            left: 100%;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-15px); }
+        }
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="emoji">🚧</div>
+        <h1>Project Showcase Coming Soon</h1>
+        <p>
+            My digital workshop is currently buzzing with activity.<br>
+            New projects will be unveiled soon—stay tuned!
+        </p>
+        <a href="index.html" class="go-back">
+            ← Go Back
+        </a>
+    </div>
+</body>
+</html>
